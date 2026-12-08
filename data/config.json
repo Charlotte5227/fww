@@ -23,7 +23,7 @@
     {
       "id": "mvotd7pxsenwo",
       "name": "国家",
-      "src": "data/images/mx4izw2hdbv5h.png",
+      "src": "data/images/mxetsird1jka1.png",
       "visible": true,
       "opacity": 1
     },
@@ -37,14 +37,14 @@
     {
       "id": "mwav3etxm2bdy",
       "name": "陣営",
-      "src": "data/images/mwav3etxp9gs9.png",
+      "src": "data/images/mxetsfagwpvv1.png",
       "visible": false,
       "opacity": 1
     },
     {
       "id": "mwav30rvsmibe",
       "name": "陣営無所属",
-      "src": "data/images/mx4izqx5ujw5e.png",
+      "src": "data/images/mxetsbjb6luz4.png",
       "visible": false,
       "opacity": 1
     },
@@ -72,7 +72,7 @@
     {
       "id": "mvot9bwdj6nj4",
       "name": "国名",
-      "src": "data/images/mx4izl6d4ahxv.png",
+      "src": "data/images/mxett475lijs2.png",
       "visible": true,
       "opacity": 1
     }
